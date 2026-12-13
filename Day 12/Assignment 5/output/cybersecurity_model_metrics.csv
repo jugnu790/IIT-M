@@ -1,0 +1,3 @@
+task,target,accuracy,balanced_accuracy,precision,recall,f1_score,roc_auc,mae,mse,rmse,r2
+Logistic Regression,intrusion,0.982,0.989778534923339,1.0,0.979557069846678,0.9896729776247849,1.0,,,,
+Linear Regression,latency,,,,,,,3.9492482797709743,24.477531168799654,4.9474772529845605,0.8839895755554704

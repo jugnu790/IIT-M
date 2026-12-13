@@ -1,0 +1,3 @@
+task,target,accuracy,balanced_accuracy,precision,recall,f1_score,roc_auc,mae,mse,rmse,r2
+Logistic Regression,disease_risk,0.9865,0.9929760665972944,0.7428571428571429,1.0,0.8524590163934426,1.0,,,,
+Linear Regression,risk_score,,,,,,,8.303528015444735,106.23016519417266,10.306801889731492,0.7732941189076957

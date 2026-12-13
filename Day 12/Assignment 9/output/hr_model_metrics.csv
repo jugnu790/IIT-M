@@ -1,0 +1,3 @@
+task,target,accuracy,balanced_accuracy,precision,recall,f1_score,roc_auc,mae,mse,rmse,r2
+Logistic Regression,attrition,0.999,0.998989898989899,1.0,0.997979797979798,0.9989888776541962,0.99999499949995,,,,
+Linear Regression,salary,,,,,,,2401.4182486802138,8877884.27997628,2979.57786942652,0.9831744816360953

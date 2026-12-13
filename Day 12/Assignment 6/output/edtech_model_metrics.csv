@@ -1,0 +1,3 @@
+task,target,accuracy,balanced_accuracy,precision,recall,f1_score,roc_auc,mae,mse,rmse,r2
+Logistic Regression,high_performer,0.9855,0.9899305555555555,1.0,0.9798611111111111,0.9898281304805332,1.0,,,,
+Linear Regression,final_score,,,,,,,4.277957492462098,41.51516898399446,6.443226597287609,0.9238119694527432
